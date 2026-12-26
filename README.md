@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/karimovarslon2009-cyber">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=F2B632&center=true&vCenter=true&width=620&lines=Python+%26+Django+developer;Websites+%7C+Telegram+bots+%7C+Admin+panels;Queue+systems+for+clinics;Khiva%2C+Uzbekistan+%F0%9F%87%BA%F0%9F%87%BF" alt="Typing SVG" />
+  </a>
+</p>
+
 # Hi, I'm Arslon Karimov 👋
 
 **Python & Django developer.** I build websites, Telegram bots, admin panels and queue systems for businesses.
@@ -71,6 +77,15 @@ Each one has an admin panel, catalog, contact form and automated tests.
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karimovarslon2009-cyber&theme=tokyonight)
 
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karimovarslon2009-cyber&layout=compact&theme=tokyonight&hide=html,css)
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake-dark.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake.svg" />
+  </picture>
+</p>
 
 ---
 
@@ -149,6 +164,15 @@ Har birida admin panel, katalog, murojaat formasi va avtomatik testlar bor.
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karimovarslon2009-cyber&theme=tokyonight)
 
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karimovarslon2009-cyber&layout=compact&theme=tokyonight&hide=html,css)
+
+## 🐍 Hissa iloni
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake-dark.svg" />
+    <img alt="Ilon animatsiyasi" src="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake.svg" />
+  </picture>
+</p>
 
 ---
 
