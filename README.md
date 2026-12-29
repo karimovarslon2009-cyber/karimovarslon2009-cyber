@@ -1,181 +1,215 @@
-<p align="center">
-  <a href="https://github.com/karimovarslon2009-cyber">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=F2B632&center=true&vCenter=true&width=620&lines=Python+%26+Django+developer;Websites+%7C+Telegram+bots+%7C+Admin+panels;Queue+systems+for+clinics;Khiva%2C+Uzbekistan+%F0%9F%87%BA%F0%9F%87%BF" alt="Typing SVG" />
-  </a>
-</p>
-
-# Hi, I'm Arslon Karimov 👋
-
-**Python & Django developer.** I build websites, Telegram bots, admin panels and queue systems for businesses.
-📍 Khiva, Uzbekistan · Co-founder of UZBECODERS and khorazmiy.team
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/karimov__arslon)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arslon_karimov)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karimovarslon2009@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arslon-portfolio.uzbecoder.workers.dev)
-
-## 🛠️ What I do
-
-| Service | Description |
-| --- | --- |
-| 🌐 **Business websites** | Websites for restaurants, clinics, hotels, shops and more. Admin panel, catalog, contact form. |
-| 🎫 **Queue systems** | Electronic queue for clinics: QR code, Telegram bot, display screen and staff panel. |
-| 🤖 **Telegram bots** | Ordering, booking and online shop bots. |
-| ⚙️ **Admin panels** | Simple web panels to manage business workflows. |
-
-## 🚀 Main projects
-
-### 🎫 Navbat — queue system for clinics
-A patient scans a QR code or takes a queue number in a Telegram bot. Staff calls the next patient, and the number shows on screen.
-Supports multiple branches, separate PINs, time-slot booking and reports.
-
-[![Live demo](https://img.shields.io/badge/Live_demo-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://navbat-bot.uzbecoder.workers.dev)
-[![Source code](https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karimovarslon2009-cyber/navbat)
-
-### 🌐 Live websites (Cloudflare Workers)
-
-| Project | What it is | Live | Code |
-| --- | --- | --- | --- |
-| **Portfolio** | Personal portfolio and CV | [Open](https://arslon-portfolio.uzbecoder.workers.dev) | [Code](https://github.com/karimovarslon2009-cyber/arslon-portfolio) |
-| **Chinor Menu** | Restaurant menu and ordering | [Open](https://chinor-menu.uzbecoder.workers.dev) | — |
-| **Karimov Markaz** | Education center website | [Open](https://karimov-markaz.uzbecoder.workers.dev) | — |
-| **UC Shop** | Game currency shop and bot | [Open](https://uc-shop.uzbecoder.workers.dev) | [Code](https://github.com/karimovarslon2009-cyber/uc-bot) |
-| **English Room** | English courses website | [Open](https://english-room.uzbecoder.workers.dev) | — |
-| **Tikuvchilar 3D** | 3D dress constructor | [Open](https://tikuvchilar-3d.uzbecoder.workers.dev) | [Code](https://github.com/karimovarslon2009-cyber/tikuvchilar-3d) |
-
-### 🌐 Django business websites
-Ready-made websites for 25+ business types: restaurant, dental clinic, hotel, online shop, flower shop, veterinary clinic and more.
-Each one has an admin panel, catalog, contact form and automated tests.
-
-[**django-restaurant**](https://github.com/karimovarslon2009-cyber/django-restaurant) · [**django-clinic**](https://github.com/karimovarslon2009-cyber/django-clinic) · [**django-hotel**](https://github.com/karimovarslon2009-cyber/django-hotel) · [**django-online-shop**](https://github.com/karimovarslon2009-cyber/django-online-shop) · [**django-veterinary-clinic**](https://github.com/karimovarslon2009-cyber/django-veterinary-clinic) · [**django-phone-repair**](https://github.com/karimovarslon2009-cyber/django-phone-repair)
-
-### 📦 Other projects
-- [**karvonbosh2**](https://github.com/karimovarslon2009-cyber/karvonbosh2) — platform for freight and drivers (Next.js + Supabase).
-- [**uzum-market-kopi**](https://github.com/karimovarslon2009-cyber/uzum-market-kopi) — online shop prototype (HTML, CSS, JS).
-
-## 💻 Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## 📊 GitHub stats
-
-![Arslon Karimov's GitHub Stats](https://github-readme-stats.vercel.app/api?username=karimovarslon2009-cyber&show_icons=true&theme=tokyonight&include_all_commits=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=karimovarslon2009-cyber&theme=tokyonight)
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karimovarslon2009-cyber&theme=tokyonight)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karimovarslon2009-cyber&layout=compact&theme=tokyonight&hide=html,css)
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake-dark.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake.svg" />
-  </picture>
-</p>
-
----
-
-💼 For work and collaboration: **karimovarslon2009@gmail.com** · [@karimov__arslon](https://www.instagram.com/karimov__arslon) · [@Arslon_karimov](https://t.me/Arslon_karimov)
-
----
+<a href="https://arslon-portfolio.uzbecoder.workers.dev"><img src="assets/banner.png" alt="KARIMOV__ARSLON" width="100%" /></a>
 
 <details>
-<summary><b>🇺🇿 O'zbekcha</b></summary>
+<summary><b>O'zbekcha o'qish</b></summary>
 
-# Salom, men Arslon Karimov 👋
+# Salom, men Arslon Karimov
 
-**Python va Django dasturchisi.** Bizneslar uchun saytlar, Telegram botlar, admin panellar va navbat tizimlari yarataman.
-📍 Xiva, O'zbekiston · UZBECODERS va khorazmiy.team asoschilaridan biri
+**Python va Django dasturchisi, Xiva, O'zbekiston.** Bizneslar uchun saytlar, Telegram botlar, admin panellar va navbat tizimlari yarataman.
 
-## 🛠️ Nima qilaman?
+UZBECODERS va khorazmiy.team asoschilaridan biriman.
 
-| Xizmat | Tavsif |
-| --- | --- |
-| 🌐 **Biznes saytlar** | Restoran, klinika, mehmonxona, do'kon va boshqa bizneslar uchun saytlar. Admin panel, katalog, murojaat formasi. |
-| 🎫 **Navbat tizimlari** | Klinikalar uchun elektron navbat: QR kod, Telegram bot, ekran va xodimlar paneli. |
-| 🤖 **Telegram botlar** | Buyurtma, yozilish va onlayn do'kon botlari. |
-| ⚙️ **Admin panellar** | Biznes jarayonlarini boshqarish uchun qulay web panellar. |
+[Portfolio](https://arslon-portfolio.uzbecoder.workers.dev) · [Telegram](https://t.me/Arslon_karimov) · [Instagram](https://www.instagram.com/karimov__arslon) · [Email](mailto:karimovarslon2009@gmail.com)
 
-## 🚀 Asosiy loyihalarim
+## Nima qilaman
 
-### 🎫 Navbat — klinikalar uchun navbat tizimi
-Bemor QR kodni skanerlaydi yoki Telegram bot orqali navbat oladi. Xodim chaqiradi, ekranda ko'rinadi.
-Ko'p filial, alohida PIN, vaqtga yozilish va hisobotlar bor.
+- **Biznes saytlar**: restoran, klinika, mehmonxona va do'konlar uchun, admin panel, katalog va murojaat formasi bilan
+- **Navbat tizimlari**: klinikalar uchun QR kod, Telegram bot, ekran va xodimlar paneli
+- **Telegram botlar**: buyurtma, yozilish va onlayn do'kon uchun
+- **Admin panellar**: kundalik ishlarni bir joydan boshqarish uchun
 
-[![Sayt](https://img.shields.io/badge/Saytni_ochish-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://navbat-bot.uzbecoder.workers.dev)
-[![Kod](https://img.shields.io/badge/Kodni_ko'rish-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karimovarslon2009-cyber/navbat)
+## Hozir ochib ko'rish mumkin
 
-### 🌐 Jonli saytlar (Cloudflare Workers)
+### Navbat: klinikalar uchun navbat tizimi
 
-| Loyiha | Nima | Sayt | Kod |
-| --- | --- | --- | --- |
-| **Portfolio** | Shaxsiy portfolio va CV | [Ochish](https://arslon-portfolio.uzbecoder.workers.dev) | [Kod](https://github.com/karimovarslon2009-cyber/arslon-portfolio) |
-| **Chinor Menu** | Restoran menyusi va buyurtma | [Ochish](https://chinor-menu.uzbecoder.workers.dev) | — |
-| **Karimov Markaz** | O'quv markaz sayti | [Ochish](https://karimov-markaz.uzbecoder.workers.dev) | — |
-| **UC Shop** | O'yin valyutasi do'koni va bot | [Ochish](https://uc-shop.uzbecoder.workers.dev) | [Kod](https://github.com/karimovarslon2009-cyber/uc-bot) |
-| **English Room** | Ingliz tili kurslari sayti | [Ochish](https://english-room.uzbecoder.workers.dev) | — |
-| **Tikuvchilar 3D** | 3D ko'ylak konstruktori | [Ochish](https://tikuvchilar-3d.uzbecoder.workers.dev) | [Kod](https://github.com/karimovarslon2009-cyber/tikuvchilar-3d) |
+Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemorni chaqiradi, raqam ekranda chiqadi. Bir nechta filial, alohida PIN, vaqtga yozilish va hisobotlar bor.
 
-### 🌐 Django biznes saytlari
-25 dan ortiq biznes uchun tayyor saytlar: restoran, stomatologiya, mehmonxona, onlayn do'kon, gul do'koni, veterinariya va boshqalar.
-Har birida admin panel, katalog, murojaat formasi va avtomatik testlar bor.
+[**Saytni ochish**](https://navbat-bot.uzbecoder.workers.dev) · [Kod](https://github.com/karimovarslon2009-cyber/navbat)
 
-[**django-restaurant**](https://github.com/karimovarslon2009-cyber/django-restaurant) · [**django-clinic**](https://github.com/karimovarslon2009-cyber/django-clinic) · [**django-hotel**](https://github.com/karimovarslon2009-cyber/django-hotel) · [**django-online-shop**](https://github.com/karimovarslon2009-cyber/django-online-shop) · [**django-veterinary-clinic**](https://github.com/karimovarslon2009-cyber/django-veterinary-clinic) · [**django-phone-repair**](https://github.com/karimovarslon2009-cyber/django-phone-repair)
+<a href="https://navbat-bot.uzbecoder.workers.dev"><img src="assets/navbat.jpg" alt="Navbat" width="100%" /></a>
 
-### 📦 Boshqa loyihalar
-- [**karvonbosh2**](https://github.com/karimovarslon2009-cyber/karvonbosh2) — yuk tashish va haydovchilar uchun platforma (Next.js + Supabase).
-- [**uzum-market-kopi**](https://github.com/karimovarslon2009-cyber/uzum-market-kopi) — onlayn do'kon prototipi (HTML, CSS, JS).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ustago.uzbecoder.workers.dev"><img src="assets/ustago.jpg" alt="UstaGo" width="100%" /></a><br />
+      <b>UstaGo</b><br />
+      Qurilish materiallari do'koni: sayt va Telegram bot<br />
+      <a href="https://ustago.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/ustago">Kod</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://chinor-menu.uzbecoder.workers.dev"><img src="assets/chinor-menu.jpg" alt="Chinor Menu" width="100%" /></a><br />
+      <b>Chinor Menu</b><br />
+      Restoran menyusi, xona broni va admin panel<br />
+      <a href="https://chinor-menu.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/chinor-menu">Kod</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://karimov-markaz.uzbecoder.workers.dev"><img src="assets/karimov-markaz.jpg" alt="Karimov Markaz" width="100%" /></a><br />
+      <b>Karimov Markaz</b><br />
+      O'quv markaz platformasi: kurslar, jadval va testlar<br />
+      <a href="https://karimov-markaz.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/karimov-markaz">Kod</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://english-room.uzbecoder.workers.dev"><img src="assets/english-room.jpg" alt="English Room" width="100%" /></a><br />
+      <b>English Room</b><br />
+      Ingliz tili platformasi: darslar, testlar va ustoz paneli<br />
+      <a href="https://english-room.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/english-room">Kod</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://suv-go.uzbecoder.workers.dev"><img src="assets/suv-go.jpg" alt="SuvGo" width="100%" /></a><br />
+      <b>SuvGo</b><br />
+      Suv yetkazib berish: mijoz, haydovchi va admin panellari<br />
+      <a href="https://suv-go.uzbecoder.workers.dev">Saytni ochish</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="100%" /></a><br />
+      <b>UC Shop</b><br />
+      O'yin valyutasi va obunalar do'koni, Telegram bot bilan<br />
+      <a href="https://uc-shop.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Kod</a>
+    </td>
+  </tr>
+</table>
 
-## 💻 Texnologiyalar
+## Bizneslar uchun Django saytlar
+
+40 dan ortiq Django repo, har biri alohida biznes turi uchun. Boshlash uchun bir nechtasi:
+
+[Restoran](https://github.com/karimovarslon2009-cyber/django-restaurant) · [Klinika](https://github.com/karimovarslon2009-cyber/django-clinic) · [Mehmonxona](https://github.com/karimovarslon2009-cyber/django-hotel) · [Onlayn do'kon](https://github.com/karimovarslon2009-cyber/django-online-shop) · [Veterinariya](https://github.com/karimovarslon2009-cyber/django-veterinary-clinic) · [Telefon ustaxonasi](https://github.com/karimovarslon2009-cyber/django-phone-repair)
+
+[Hammasini ko'rish](https://github.com/karimovarslon2009-cyber?tab=repositories&q=django)
+
+## Boshqa loyihalar
+
+- [karvonbosh2](https://github.com/karimovarslon2009-cyber/karvonbosh2): yuk tashish va haydovchilar platformasi (Next.js, FastAPI, Supabase)
+- [online-test](https://github.com/karimovarslon2009-cyber/online-test): onlayn testlar va PDF sertifikat (Django)
+- [uzum-market-kopi](https://github.com/karimovarslon2009-cyber/uzum-market-kopi): onlayn do'kon prototipi (HTML, CSS, JavaScript)
+
+## Texnologiyalar
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## 📊 GitHub statistikam
+## Loyihangiz bormi?
 
-![Arslon Karimov's GitHub Stats](https://github-readme-stats.vercel.app/api?username=karimovarslon2009-cyber&show_icons=true&theme=tokyonight&include_all_commits=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=karimovarslon2009-cyber&theme=tokyonight)
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karimovarslon2009-cyber&theme=tokyonight)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karimovarslon2009-cyber&layout=compact&theme=tokyonight&hide=html,css)
-
-## 🐍 Hissa iloni
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake-dark.svg" />
-    <img alt="Ilon animatsiyasi" src="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake.svg" />
-  </picture>
-</p>
-
----
-
-💼 Hamkorlik va buyurtma uchun: **karimovarslon2009@gmail.com** · [@karimov__arslon](https://www.instagram.com/karimov__arslon) · [@Arslon_karimov](https://t.me/Arslon_karimov)
+[Telegram](https://t.me/Arslon_karimov) orqali yoki [karimovarslon2009@gmail.com](mailto:karimovarslon2009@gmail.com) manziliga yozing.
 
 </details>
+
+# Hi, I'm Arslon Karimov
+
+**Python & Django developer in Khiva, Uzbekistan.** I build websites, Telegram bots, admin panels and queue systems for businesses.
+
+Co-founder of UZBECODERS and khorazmiy.team.
+
+[Portfolio](https://arslon-portfolio.uzbecoder.workers.dev) · [Telegram](https://t.me/Arslon_karimov) · [Instagram](https://www.instagram.com/karimov__arslon) · [Email](mailto:karimovarslon2009@gmail.com)
+
+## What I build
+
+- **Business websites** for restaurants, clinics, hotels and shops, with an admin panel, catalog and contact form
+- **Queue systems** for clinics: QR code, Telegram bot, display screen and staff panel
+- **Telegram bots** for orders, bookings and online shops
+- **Admin panels** that keep everyday business work in one place
+
+## Projects you can open now
+
+### Navbat: a queue system for clinics
+
+Patients scan a QR code or take a number in a Telegram bot. Staff call the next patient, and the number appears on the screen. It supports several branches, separate PINs, time-slot booking and reports.
+
+[**Open site**](https://navbat-bot.uzbecoder.workers.dev) · [Code](https://github.com/karimovarslon2009-cyber/navbat)
+
+<a href="https://navbat-bot.uzbecoder.workers.dev"><img src="assets/navbat.jpg" alt="Navbat" width="100%" /></a>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ustago.uzbecoder.workers.dev"><img src="assets/ustago.jpg" alt="UstaGo" width="100%" /></a><br />
+      <b>UstaGo</b><br />
+      Building materials shop with a website and a Telegram bot<br />
+      <a href="https://ustago.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/ustago">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://chinor-menu.uzbecoder.workers.dev"><img src="assets/chinor-menu.jpg" alt="Chinor Menu" width="100%" /></a><br />
+      <b>Chinor Menu</b><br />
+      Restaurant menu with room booking and an admin panel<br />
+      <a href="https://chinor-menu.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/chinor-menu">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://karimov-markaz.uzbecoder.workers.dev"><img src="assets/karimov-markaz.jpg" alt="Karimov Markaz" width="100%" /></a><br />
+      <b>Karimov Markaz</b><br />
+      Learning center platform with courses, schedules and tests<br />
+      <a href="https://karimov-markaz.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/karimov-markaz">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://english-room.uzbecoder.workers.dev"><img src="assets/english-room.jpg" alt="English Room" width="100%" /></a><br />
+      <b>English Room</b><br />
+      English learning platform with lessons, tests and a teacher panel<br />
+      <a href="https://english-room.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/english-room">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://suv-go.uzbecoder.workers.dev"><img src="assets/suv-go.jpg" alt="SuvGo" width="100%" /></a><br />
+      <b>SuvGo</b><br />
+      Water delivery with customer, driver and admin panels<br />
+      <a href="https://suv-go.uzbecoder.workers.dev">Open site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="100%" /></a><br />
+      <b>UC Shop</b><br />
+      Game currency and subscriptions shop with a Telegram bot<br />
+      <a href="https://uc-shop.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Code</a>
+    </td>
+  </tr>
+</table>
+
+## Django websites for businesses
+
+More than 40 Django repositories, each for a different kind of business. A few to start with:
+
+[Restaurant](https://github.com/karimovarslon2009-cyber/django-restaurant) · [Clinic](https://github.com/karimovarslon2009-cyber/django-clinic) · [Hotel](https://github.com/karimovarslon2009-cyber/django-hotel) · [Online shop](https://github.com/karimovarslon2009-cyber/django-online-shop) · [Veterinary clinic](https://github.com/karimovarslon2009-cyber/django-veterinary-clinic) · [Phone repair](https://github.com/karimovarslon2009-cyber/django-phone-repair)
+
+[See all of them](https://github.com/karimovarslon2009-cyber?tab=repositories&q=django)
+
+## More projects
+
+- [karvonbosh2](https://github.com/karimovarslon2009-cyber/karvonbosh2): freight and drivers platform (Next.js, FastAPI, Supabase)
+- [online-test](https://github.com/karimovarslon2009-cyber/online-test): online tests with PDF certificates (Django)
+- [uzum-market-kopi](https://github.com/karimovarslon2009-cyber/uzum-market-kopi): online shop prototype (HTML, CSS, JavaScript)
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake-dark.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/karimovarslon2009-cyber/karimovarslon2009-cyber/output/snake.svg" width="100%" />
+</picture>
+
+## Have a project in mind?
+
+Write to me on [Telegram](https://t.me/Arslon_karimov) or at [karimovarslon2009@gmail.com](mailto:karimovarslon2009@gmail.com).
