@@ -24,7 +24,7 @@ UZBECODERS va khorazmiy.team asoschilaridan biriman.
 
 Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemorni chaqiradi, raqam ekranda chiqadi. Bir nechta filial, alohida PIN, vaqtga yozilish va hisobotlar bor.
 
-[**Saytni ochish**](https://navbat-bot.uzbecoder.workers.dev) · [Kod](https://github.com/karimovarslon2009-cyber/navbat)
+[**Saytni ochish**](https://navbat-bot.uzbecoder.workers.dev)
 
 <a href="https://navbat-bot.uzbecoder.workers.dev"><img src="assets/navbat.jpg" alt="Navbat" width="100%" /></a>
 
@@ -34,13 +34,13 @@ Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemor
       <a href="https://ustago.uzbecoder.workers.dev"><img src="assets/ustago.jpg" alt="UstaGo" width="100%" /></a><br />
       <b>UstaGo</b><br />
       Qurilish materiallari do'koni: sayt va Telegram bot<br />
-      <a href="https://ustago.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/ustago">Kod</a>
+      <a href="https://ustago.uzbecoder.workers.dev">Saytni ochish</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://chinor-menu.uzbecoder.workers.dev"><img src="assets/chinor-menu.jpg" alt="Chinor Menu" width="100%" /></a><br />
       <b>Chinor Menu</b><br />
       Restoran menyusi, xona broni va admin panel<br />
-      <a href="https://chinor-menu.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/chinor-menu">Kod</a>
+      <a href="https://chinor-menu.uzbecoder.workers.dev">Saytni ochish</a>
     </td>
   </tr>
   <tr>
@@ -48,13 +48,13 @@ Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemor
       <a href="https://karimov-markaz.uzbecoder.workers.dev"><img src="assets/karimov-markaz.jpg" alt="Karimov Markaz" width="100%" /></a><br />
       <b>Karimov Markaz</b><br />
       O'quv markaz platformasi: kurslar, jadval va testlar<br />
-      <a href="https://karimov-markaz.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/karimov-markaz">Kod</a>
+      <a href="https://karimov-markaz.uzbecoder.workers.dev">Saytni ochish</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://english-room.uzbecoder.workers.dev"><img src="assets/english-room.jpg" alt="English Room" width="100%" /></a><br />
       <b>English Room</b><br />
       Ingliz tili platformasi: darslar, testlar va ustoz paneli<br />
-      <a href="https://english-room.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/english-room">Kod</a>
+      <a href="https://english-room.uzbecoder.workers.dev">Saytni ochish</a>
     </td>
   </tr>
   <tr>
@@ -62,7 +62,7 @@ Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemor
       <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="50%" /></a><br />
       <b>UC Shop</b><br />
       O'yin valyutasi va obunalar do'koni, Telegram bot bilan<br />
-      <a href="https://uc-shop.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Kod</a>
+      <a href="https://uc-shop.uzbecoder.workers.dev">Saytni ochish</a>
     </td>
   </tr>
 </table>
@@ -77,9 +77,9 @@ Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemor
 
 ## Boshqa loyihalar
 
-- [karvonbosh2](https://github.com/karimovarslon2009-cyber/karvonbosh2): yuk tashish va haydovchilar platformasi (Next.js, FastAPI, Supabase)
+- karvonbosh2: yuk tashish va haydovchilar platformasi (Next.js, FastAPI, Supabase)
 - [online-test](https://github.com/karimovarslon2009-cyber/online-test): onlayn testlar va PDF sertifikat (Django)
-- [uzum-market-kopi](https://github.com/karimovarslon2009-cyber/uzum-market-kopi): onlayn do'kon prototipi (HTML, CSS, JavaScript)
+- uzum-market-kopi: onlayn do'kon prototipi (HTML, CSS, JavaScript)
 
 ## Texnologiyalar
 
@@ -121,7 +121,7 @@ Co-founder of UZBECODERS and khorazmiy.team.
 
 Patients scan a QR code or take a number in a Telegram bot. Staff call the next patient, and the number appears on the screen. It supports several branches, separate PINs, time-slot booking and reports.
 
-[**Open site**](https://navbat-bot.uzbecoder.workers.dev) · [Code](https://github.com/karimovarslon2009-cyber/navbat)
+[**Open site**](https://navbat-bot.uzbecoder.workers.dev)
 
 <a href="https://navbat-bot.uzbecoder.workers.dev"><img src="assets/navbat.jpg" alt="Navbat" width="100%" /></a>
 
@@ -131,13 +131,13 @@ Patients scan a QR code or take a number in a Telegram bot. Staff call the next 
       <a href="https://ustago.uzbecoder.workers.dev"><img src="assets/ustago.jpg" alt="UstaGo" width="100%" /></a><br />
       <b>UstaGo</b><br />
       Building materials shop with a website and a Telegram bot<br />
-      <a href="https://ustago.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/ustago">Code</a>
+      <a href="https://ustago.uzbecoder.workers.dev">Open site</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://chinor-menu.uzbecoder.workers.dev"><img src="assets/chinor-menu.jpg" alt="Chinor Menu" width="100%" /></a><br />
       <b>Chinor Menu</b><br />
       Restaurant menu with room booking and an admin panel<br />
-      <a href="https://chinor-menu.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/chinor-menu">Code</a>
+      <a href="https://chinor-menu.uzbecoder.workers.dev">Open site</a>
     </td>
   </tr>
   <tr>
@@ -145,13 +145,13 @@ Patients scan a QR code or take a number in a Telegram bot. Staff call the next 
       <a href="https://karimov-markaz.uzbecoder.workers.dev"><img src="assets/karimov-markaz.jpg" alt="Karimov Markaz" width="100%" /></a><br />
       <b>Karimov Markaz</b><br />
       Learning center platform with courses, schedules and tests<br />
-      <a href="https://karimov-markaz.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/karimov-markaz">Code</a>
+      <a href="https://karimov-markaz.uzbecoder.workers.dev">Open site</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://english-room.uzbecoder.workers.dev"><img src="assets/english-room.jpg" alt="English Room" width="100%" /></a><br />
       <b>English Room</b><br />
       English learning platform with lessons, tests and a teacher panel<br />
-      <a href="https://english-room.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/english-room">Code</a>
+      <a href="https://english-room.uzbecoder.workers.dev">Open site</a>
     </td>
   </tr>
   <tr>
@@ -159,7 +159,7 @@ Patients scan a QR code or take a number in a Telegram bot. Staff call the next 
       <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="50%" /></a><br />
       <b>UC Shop</b><br />
       Game currency and subscriptions shop with a Telegram bot<br />
-      <a href="https://uc-shop.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Code</a>
+      <a href="https://uc-shop.uzbecoder.workers.dev">Open site</a>
     </td>
   </tr>
 </table>
@@ -174,9 +174,9 @@ More than 40 Django repositories, each for a different kind of business. A few t
 
 ## More projects
 
-- [karvonbosh2](https://github.com/karimovarslon2009-cyber/karvonbosh2): freight and drivers platform (Next.js, FastAPI, Supabase)
+- karvonbosh2: freight and drivers platform (Next.js, FastAPI, Supabase)
 - [online-test](https://github.com/karimovarslon2009-cyber/online-test): online tests with PDF certificates (Django)
-- [uzum-market-kopi](https://github.com/karimovarslon2009-cyber/uzum-market-kopi): online shop prototype (HTML, CSS, JavaScript)
+- uzum-market-kopi: online shop prototype (HTML, CSS, JavaScript)
 
 ## Tech stack
 
