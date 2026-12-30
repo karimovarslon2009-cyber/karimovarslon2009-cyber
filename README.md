@@ -58,14 +58,8 @@ Bemor QR kodni skanerlaydi yoki Telegram botdan raqam oladi. Xodim keyingi bemor
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://suv-go.uzbecoder.workers.dev"><img src="assets/suv-go.jpg" alt="SuvGo" width="100%" /></a><br />
-      <b>SuvGo</b><br />
-      Suv yetkazib berish: mijoz, haydovchi va admin panellari<br />
-      <a href="https://suv-go.uzbecoder.workers.dev">Saytni ochish</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="100%" /></a><br />
+    <td colspan="2" align="center">
+      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="50%" /></a><br />
       <b>UC Shop</b><br />
       O'yin valyutasi va obunalar do'koni, Telegram bot bilan<br />
       <a href="https://uc-shop.uzbecoder.workers.dev">Saytni ochish</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Kod</a>
@@ -161,14 +155,8 @@ Patients scan a QR code or take a number in a Telegram bot. Staff call the next 
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://suv-go.uzbecoder.workers.dev"><img src="assets/suv-go.jpg" alt="SuvGo" width="100%" /></a><br />
-      <b>SuvGo</b><br />
-      Water delivery with customer, driver and admin panels<br />
-      <a href="https://suv-go.uzbecoder.workers.dev">Open site</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="100%" /></a><br />
+    <td colspan="2" align="center">
+      <a href="https://uc-shop.uzbecoder.workers.dev"><img src="assets/uc-shop.jpg" alt="UC Shop" width="50%" /></a><br />
       <b>UC Shop</b><br />
       Game currency and subscriptions shop with a Telegram bot<br />
       <a href="https://uc-shop.uzbecoder.workers.dev">Open site</a> · <a href="https://github.com/karimovarslon2009-cyber/uc-bot">Code</a>
